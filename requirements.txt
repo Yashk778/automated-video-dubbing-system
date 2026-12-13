@@ -1,0 +1,21 @@
+
+# Video downloading
+yt-dlp
+
+# Audio and video processing
+ffmpeg-python
+
+# Speech-to-text API (Groq Whisper)
+groq
+
+# Translation (Google Gemini)
+google-genai
+
+# Text-to-speech
+edge-tts
+
+# Environment variables
+python-dotenv
+
+# Workflow orchestration (future implementation)
+langgraph
